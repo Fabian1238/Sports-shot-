@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SPORTS SHOT — Join the Discord</title>
+  <meta name="description" content="Join the Sports Shot Discord: live chats, watch-alongs, picks, memes. Click to enter." />
+  <meta property="og:title" content="SPORTS SHOT — Discord Invite" />
+  <meta property="og:description" content="It looks mysterious, but it’s legit: tap to join our Discord." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://discord.gg/mC3wjd9h" />
+  <meta name="theme-color" content="#0c1220" />
+  <style>
+    :root {
+      --bg:#070b14; --card:#0e1628; --accent:#22e3ff; --accent2:#79ff6b; --text:#e9f1ff; --muted:#99a4bf;
+    }
+    * { box-sizing:border-box }
+    html,body { height:100% }
+    body {
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--text); background: radial-gradient(1200px 600px at 70% -10%, #0c1c3a55, transparent),
+                         radial-gradient(800px 400px at 0% 100%, #0b2a36aa, transparent), var(--bg);
+      display:flex; align-items:center; justify-content:center; padding:24px;
+    }
+    .frame {
+      width:min(840px, 100%); background:linear-gradient(180deg, #0f1b33 0%, var(--card) 100%);
+      border:1px solid #1f2c4c; border-radius:18px; padding:28px; position:relative; overflow:hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,.45), inset 0 0 0 1px #26365a;
+    }
+    .scan {
+      position:absolute; inset:-150% -20%; background:
+        repeating-linear-gradient(180deg, rgba(34,227,255,.05), rgba(34,227,255,.05) 2px,
+                                   transparent 2px, transparent 6px);
+      animation: sweep 9s linear infinite;
+      pointer-events:none; mix-blend-mode:screen; filter: blur(.4px);
+    }
+    @keyframes sweep { from { transform: translateY(-10%) } to { transform: translateY(10%) } }
+    .badge { font: 12px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color:var(--muted);
+             letter-spacing:.12em; text-transform:uppercase; display:inline-flex; gap:.5ch; align-items:center }
+    .dot { width:8px; height:8px; border-radius:999px; background:var(--accent2); box-shadow:0 0 14px var(--accent2) }
+    h1 { margin:10px 0 8px; font-size: clamp(28px, 5vw, 40px); letter-spacing:.02em }
+    p.lead { margin:0 0 18px; color:var(--muted) }
+    .grid { display:grid; grid-template-columns:1fr; gap:18px; margin-top:18px }
+    .panel {
+      background:#0b1324; border:1px solid #1e2a48; border-radius:14px; padding:16px 16px 14px;
+    }
+    .row { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between }
+    .cta {
+      display:inline-flex; align-items:center; justify-content:center; gap:.6ch;
+      padding:14px 18px; border-radius:12px; background:linear-gradient(90deg, var(--accent), var(--accent2));
+      color:#001016; font-weight:700; text-decoration:none; letter-spacing:.02em; border:none;
+      box-shadow: 0 6px 22px rgba(34,227,255,.25), 0 6px 22px rgba(121,255,107,.18);
+      transition: transform .08s ease;
+    }
+    .cta:hover { transform: translateY(-1px) scale(1.01) }
+    .tiny { font:12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color:#8aa0c8 }
+    .ok {
+      color:#9fe7ff; background:#0a1224; border:1px dashed #234066; border-radius:10px; padding:10px 12px; margin-top:8px
+    }
+    .sports { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px }
+    .chip { padding:6px 10px; border-radius:999px; border:1px solid #29406a; background:#0b1630; font-size:12px }
+    footer { margin-top:16px; color:#6e81a7; font-size:12px }
+    .disclose { color:#a9ffd0 }
+  </style>
+</head>
+<body>
+  <main class="frame" role="main" aria-labelledby="title">
+    <div class="scan" aria-hidden="true"></div>
+
+    <div class="badge"><span class="dot" aria-hidden="true"></span> system online • verified</div>
+    <h1 id="title">SPORTS SHOT</h1>
+    <p class="lead">Join our Discord for live chats, watch-alongs, picks, and memes. This page looks mysterious on purpose—but it’s a real, safe invite.</p>
+
+    <section class="grid" aria-label="Join">
+      <div class="panel">
+        <div class="row">
+          <div>
+            <strong>Ready?</strong><br />
+            <span class="tiny">You’re about to open a Discord invite in a new tab.</span>
+          </div>
+          <a class="cta" href="https://discord.gg/mC3wjd9h" target="_blank" rel="noopener">
+            Enter Discord
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42L17.59 5H14V3z"/><path d="M5 5h5V3H3v7h2V5z"/></svg>
+          </a>
+        </div>
+        <div class="ok">
+          <strong>Transparency:</strong>
+          <span class="disclose">This is not a scam, phishing page, or download prompt.</span>
+          Clicking the button simply opens <code>discord.gg/mC3wjd9h</code>.
+        </div>
+        <div class="sports" aria-label="Sports tags">
+          <span class="chip">NBA</span><span class="chip">NFL</span><span class="chip">MLB</span>
+          <span class="chip">NHL</span><span class="chip">Soccer</span><span class="chip">UFC</span>
+          <span class="chip">F1</span><span class="chip">NCAA</span>
+        </div>
+      </div>
+
+      <div class="panel" aria-label="Safety">
+        <strong>Stay safe online</strong>
+        <ul class="tiny" style="margin:8px 0 0 18px">
+          <li>Never enter passwords or payment info on unfamiliar pages.</li>
+          <li>Check the URL before clicking links.</li>
+          <li>Report suspicious activity to Discord Trust &amp; Safety.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>© <span id="y"></span> Sports Shot • Community landing page</footer>
+  </main>
+
+  <script>
+    // Set year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
